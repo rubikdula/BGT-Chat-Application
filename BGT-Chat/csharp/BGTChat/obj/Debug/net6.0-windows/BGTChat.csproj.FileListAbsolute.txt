@@ -1,0 +1,4 @@
+C:\programim\BGT-Chat-Application\BGT-Chat\csharp\BGTChat\obj\Debug\net6.0-windows\BGTChat.GeneratedMSBuildEditorConfig.editorconfig
+C:\programim\BGT-Chat-Application\BGT-Chat\csharp\BGTChat\obj\Debug\net6.0-windows\BGTChat.AssemblyInfoInputs.cache
+C:\programim\BGT-Chat-Application\BGT-Chat\csharp\BGTChat\obj\Debug\net6.0-windows\BGTChat.AssemblyInfo.cs
+C:\programim\BGT-Chat-Application\BGT-Chat\csharp\BGTChat\obj\Debug\net6.0-windows\BGTChat.csproj.CoreCompileInputs.cache

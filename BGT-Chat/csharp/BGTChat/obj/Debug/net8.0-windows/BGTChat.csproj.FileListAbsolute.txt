@@ -1,0 +1,14 @@
+C:\programim\BGT-Chat-Application\BGT-Chat\csharp\BGTChat\bin\Debug\net8.0-windows\BGTChat.exe
+C:\programim\BGT-Chat-Application\BGT-Chat\csharp\BGTChat\bin\Debug\net8.0-windows\BGTChat.deps.json
+C:\programim\BGT-Chat-Application\BGT-Chat\csharp\BGTChat\bin\Debug\net8.0-windows\BGTChat.runtimeconfig.json
+C:\programim\BGT-Chat-Application\BGT-Chat\csharp\BGTChat\bin\Debug\net8.0-windows\BGTChat.dll
+C:\programim\BGT-Chat-Application\BGT-Chat\csharp\BGTChat\bin\Debug\net8.0-windows\BGTChat.pdb
+C:\programim\BGT-Chat-Application\BGT-Chat\csharp\BGTChat\obj\Debug\net8.0-windows\BGTChat.GeneratedMSBuildEditorConfig.editorconfig
+C:\programim\BGT-Chat-Application\BGT-Chat\csharp\BGTChat\obj\Debug\net8.0-windows\BGTChat.AssemblyInfoInputs.cache
+C:\programim\BGT-Chat-Application\BGT-Chat\csharp\BGTChat\obj\Debug\net8.0-windows\BGTChat.AssemblyInfo.cs
+C:\programim\BGT-Chat-Application\BGT-Chat\csharp\BGTChat\obj\Debug\net8.0-windows\BGTChat.csproj.CoreCompileInputs.cache
+C:\programim\BGT-Chat-Application\BGT-Chat\csharp\BGTChat\obj\Debug\net8.0-windows\BGTChat.dll
+C:\programim\BGT-Chat-Application\BGT-Chat\csharp\BGTChat\obj\Debug\net8.0-windows\refint\BGTChat.dll
+C:\programim\BGT-Chat-Application\BGT-Chat\csharp\BGTChat\obj\Debug\net8.0-windows\BGTChat.pdb
+C:\programim\BGT-Chat-Application\BGT-Chat\csharp\BGTChat\obj\Debug\net8.0-windows\BGTChat.genruntimeconfig.cache
+C:\programim\BGT-Chat-Application\BGT-Chat\csharp\BGTChat\obj\Debug\net8.0-windows\ref\BGTChat.dll
